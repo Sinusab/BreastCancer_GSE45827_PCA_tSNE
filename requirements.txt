@@ -1,6 +1,8 @@
 pandas
 numpy
+scipy>=1.11
+scikit-learn>=1.2
 matplotlib
-seaborn
-scikit-learn
+seaborn>=0.13
+gseapy
 jupyter

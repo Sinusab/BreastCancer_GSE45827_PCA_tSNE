@@ -1,0 +1,7 @@
+,macro_f1,macro_f1,balanced_accuracy,balanced_accuracy
+,mean,std,mean,std
+model,,,,
+logistic_regression,0.952,0.045,0.955,0.041
+pca_logistic,0.936,0.046,0.938,0.043
+random_forest,0.936,0.047,0.938,0.043
+svm,0.962,0.028,0.963,0.026
